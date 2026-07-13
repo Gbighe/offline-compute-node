@@ -1,0 +1,6 @@
+interface:
+  display_name: "Offline Compute Node"
+  short_description: "Six bounded SSH workflows for an offline compute server"
+  default_prompt: "Use $offline-compute-node to preflight, submit, inspect, debug, patch, or resume a job on an SSH-only offline compute node."
+policy:
+  allow_implicit_invocation: true

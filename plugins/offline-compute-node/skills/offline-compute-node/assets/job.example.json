@@ -1,0 +1,21 @@
+{
+  "run_id": "example-analysis-001",
+  "command": "bash scripts/run.example.sh",
+  "resume_command": "bash scripts/run.example.sh --resume",
+  "upload_paths": [
+    "job.json",
+    "scripts",
+    "configs"
+  ],
+  "required_commands": [
+    "bash",
+    "python3"
+  ],
+  "expected_outputs": [
+    "outputs/summary.json"
+  ],
+  "environment_probes": [
+    "python3 --version",
+    "bash --version"
+  ]
+}

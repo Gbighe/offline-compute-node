@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.zip
+server.json
+debug-bundles/
+.ocn-test/

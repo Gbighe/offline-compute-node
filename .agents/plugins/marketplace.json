@@ -1,0 +1,16 @@
+{
+  "name": "offline-compute-node-marketplace",
+  "plugins": [
+    {
+      "name": "offline-compute-node",
+      "source": {
+        "source": "local",
+        "path": "./plugins/offline-compute-node"
+      },
+      "policy": {
+        "installation": "AVAILABLE"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

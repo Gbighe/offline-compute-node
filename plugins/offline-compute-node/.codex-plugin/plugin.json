@@ -1,0 +1,6 @@
+{
+  "name": "offline-compute-node",
+  "version": "1.0.0",
+  "description": "Token-efficient SSH job orchestration for offline POSIX compute nodes without Codex on the remote host.",
+  "skills": "./skills/"
+}
